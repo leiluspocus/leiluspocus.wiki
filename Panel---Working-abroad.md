@@ -19,7 +19,7 @@ _Goal: List questions for participants, to help them prepare_
 
 ### Acclimating
 
-@Ana @Fiona @Jennice 
+@Ana @Jennice 
 * What can we do, as Frenchies, to help our newcomers to integrate ?
 
 ### Coming back home
