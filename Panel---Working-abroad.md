@@ -1,5 +1,4 @@
-## Panel Working Abroad
-
+_Goal: List questions for participants, to help them prepare_
 
 ### Presentation
 * Where did you go ? How old were you when you left ? Which job / kind of company did you join ?
