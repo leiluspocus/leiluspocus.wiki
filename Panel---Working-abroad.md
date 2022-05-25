@@ -8,7 +8,7 @@ _Goal: List questions for participants, to help them prepare_
 ### Before departure (5 mn)
 @Everyone 
 * Did you struggle with paperwork ?
-* Did you company help you ? What did they do well or wrong ?
+* Did your company help you ? What did they do well or wrong ?
 
 ### Working  (5 mn)
 @Everyone 
