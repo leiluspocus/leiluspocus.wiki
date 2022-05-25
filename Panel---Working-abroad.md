@@ -20,13 +20,13 @@ _Goal: List questions for participants, to help them prepare_
 * What can we do, as Frenchies, to help our newcomers to integrate ?
 
 ### Coming back home (5 mn)
-_Squeezable_
-@Marie  @Fiona
+_If we're running low on time, we will skip this part_ 
+@Marie  @Fiona @Maria (I think you're French and your expat experience was in London?)
 
 * Why did you come back to France ? 
 * How to prepare your return to your hometown ?
 
-Note to myself: Ask @Maria where she's from 😅 
+Note to myself: Ask @Maria where she's from to see which question I can ask her (acclimating or coming back home) 😅 
 
 ### Tips for people (5 mn)
 @Everyone 
