@@ -19,5 +19,7 @@ What do you wish you knew before leaving ? Any tips for people who want to live 
 
 Do you see any differences between tech world there and here ? In the Meetup Communities for example ?
 
-@Marie 
-Why did you come back to France ? How to prepare your return to your hometown ?
+@Marie  @Fiona
+
+* Why did you come back to France ? 
+* How to prepare your return to your hometown ?
